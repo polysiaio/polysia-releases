@@ -21,4 +21,4 @@ sha256sum -c --ignore-missing SHA256SUMS
 ```
 `polysia-release.pem` is embedded in `install.sh` and published on https://polysia.io/security (after the release key ceremony).
 
-Security reports: security@polysia.io — see https://polysia.io/security
+Security reports: contact@polysia.io (subject: Security) — see https://polysia.io/security
